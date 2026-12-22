@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Chat Bot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="chat-box">
+        <div class="chat-header">Gym Chat Bot</div>
+
+        <div class="chat-messages" id="messages">
+            <div class="msg bot">Привет! Я фитнес-бот. Спроси про тренировку, упражнения, абонемент или тренера.</div>
+        </div>
+
+        <form class="chat-input" id="chatForm">
+            <input id="userInput" type="text" placeholder="Напиши сообщение..." autocomplete="off">
+            <button type="submit" id="sendBtn">Отправить</button>
+            <button type="button" class="clear-btn" id="clearBtn">Очистить</button>
+        </form>
+
+        <div class="error" id="errorText"></div>
+    </div>
+
+    <script type="module" src="/static/script.js"></script>
+</body>
+</html>
